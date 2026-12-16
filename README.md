@@ -6,5 +6,5 @@ Originalmente com XFCE, e depois mudamos pra Wmaker para apoiar o projeto GNUste
 
 ## Contato:
 
-Contato do Oxyohan: omochaincontato@gmail.com
+Contato do Oxyohan: omochaincontato@gmail.com <br>
 Site do Oxyohan: https://omochaindev.github.io/OxyohanOS/index.html
